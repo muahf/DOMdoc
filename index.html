@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<HTML>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 практическая</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    
+</head>
+<body>
+    <h2>1 Модуль</h2>
+    <article class = "cards">
+        <div><h3>1 Задача</h3></div>
+        <div class = "shapes">
+            <div class = "shape shape1 style-state-1" id = "shape1"><img src="kitten1.jpg" alt = "kit"></div>
+            <div class = "shape shape1 style-state-1" id = "shape2"><img src="kitten2.jpg" alt = "kit"></div>
+            <div class = "shape shape1 style-state-1" id = "shape3"><img src="kitten3.jpg" alt = "kit"></div>
+            <div class = "shape shape1 style-state-1" id = "shape4"><img src="kitten4.jpg" alt = "kit"></div>
+            <div class = "shape shape1 style-state-1 " id = "shape5"><img src="kitten5.jpg" alt = "kit"></div>
+        </div>
+        <div class = "buttom">
+        <button id = "razmer">Изменить размер</button>
+        <button id = "forma">Изменить форму и фильтр</button>
+    </div>
+    </article>
+     <article class = "cards">
+        <div><h3>2 Задача</h3></div>
+        <div class="field-container">
+            <div class="field" id="field">
+            
+            </div>
+            <div class="field-info">
+                <p>Правый клик по полю - создать маркер</p>
+                <p>Левый клик на маркере - удалить маркер</p>
+                <p>Двойной клик по полю - удалить все маркеры</p>
+            </div>
+    </div>
+    </article>
+     <h2>2 Модуль</h2>
+    <article class = "cards">
+        <div><h3>3 Задача</h3></div>
+        <div class="key-hint">
+            <div class="hint-item ctrl">Ctrl: Круги</div>
+            <div class="hint-item alt">Alt: Квадраты</div>
+            <div class="hint-item shift">Shift: Плотность x2</div>
+            <div class="hint-item combo">Ctrl+Alt: Треугольники</div>
+        </div>
+        <div class="active-keys" id="activeKeys">Активные клавиши: </div>
+    </div>
+
+    <div class="interactive-area" id="interactiveArea">
+        <div class="elements-container" id="elementsContainer"></div>
+    </div>
+
+    <div class="color-panel" id="colorPanel">
+        <div class="color-item selected" data-color="blue" style="background: #2196f3;"></div>
+        <div class="color-item" data-color="green" style="background: #4caf50;"></div>
+        <div class="color-item" data-color="orange" style="background: #ff9800;"></div>
+        <div class="color-item" data-color="red" style="background: #f44336;"></div>
+    </div>
+
+    <div class="density-indicator" id="densityIndicator">Текущая плотность: 1x</div>
+    
+    <button class="clear-btn" id="clearBtn">Очистить область</button>
+
+        </div>
+    </article>
+     <h2>3 Модуль</h2>
+    <article class = "cards">
+        <div><h3>5 Задача</h3></div>
+       
+        <div class="containers-wrapper">
+        <!-- Контейнер A -->
+        <div class="container-card" id="containerA" data-container="A">
+            <div class="container-header">
+                <h3>Контейнер A</h3>
+                <span class="counter" id="counterA">6 элементов</span>
+            </div>
+            <div class="elements-grid" id="containerA-elements">
+                <!-- Элементы будут добавлены через JavaScript -->
+            </div>
+        </div>
+
+        <!-- Контейнер B -->
+        <div class="container-card" id="containerB" data-container="B">
+            <div class="container-header">
+                <h3>Контейнер B</h3>
+                <span class="counter" id="counterB">0 элементов</span>
+            </div>
+            <div class="elements-grid" id="containerB-elements">
+                <!-- Элементы будут добавлены через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Информация о выбранном элементе -->
+    <div class="selected-info">
+        <p>🔸 Выбран элемент: <span id="selectedDisplay">никто</span></p>
+    </div>
+
+        
+    </article>
+        <script src="script.js"></script> 
+</body>
+</HTML>
